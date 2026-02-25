@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Task3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{647346ED-956B-4463-8679-722136B4E1AD}|Task3.vcxproj|C:\\Users\\User\\source\\repos\\Task3\\Task3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{647346ED-956B-4463-8679-722136B4E1AD}|Task3.vcxproj|solutionrelative:Task3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647346ED-956B-4463-8679-722136B4E1AD}|Task3.vcxproj|C:\\Users\\User\\source\\repos\\Task3\\f1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{647346ED-956B-4463-8679-722136B4E1AD}|Task3.vcxproj|solutionrelative:f1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647346ED-956B-4463-8679-722136B4E1AD}|Task3.vcxproj|C:\\Users\\User\\source\\repos\\Task3\\f2.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{647346ED-956B-4463-8679-722136B4E1AD}|Task3.vcxproj|solutionrelative:f2.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "f2.txt",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Task3\\f2.txt",
+              "RelativeDocumentMoniker": "f2.txt",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Task3\\f2.txt",
+              "RelativeToolTip": "f2.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-19T16:43:30.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "f1.txt",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Task3\\f1.txt",
+              "RelativeDocumentMoniker": "f1.txt",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Task3\\f1.txt",
+              "RelativeToolTip": "f1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-19T16:43:14.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task3.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Task3\\Task3.cpp",
+              "RelativeDocumentMoniker": "Task3.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Task3\\Task3.cpp",
+              "RelativeToolTip": "Task3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T16:40:54.477Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Task5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A38ECB7B-95B3-4760-BF43-DB2C93C0B32B}|Task5.vcxproj|C:\\Users\\User\\source\\repos\\Task5\\Task5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A38ECB7B-95B3-4760-BF43-DB2C93C0B32B}|Task5.vcxproj|solutionrelative:Task5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task5.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Task5\\Task5.cpp",
+              "RelativeDocumentMoniker": "Task5.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Task5\\Task5.cpp*",
+              "RelativeToolTip": "Task5.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T16:50:33.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
